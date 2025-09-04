@@ -1,0 +1,12 @@
+SELECT 'Iniciando creación de procedimientos' AS STATUS;
+SOURCE database/procedures/product/CreateProductAndRecipeSP.sql;
+SOURCE database/procedures/order/AddToCartSP.sql;
+SOURCE database/procedures/order/CompleteOrderSP.sql;
+SOURCE database/procedures/order/ConfirmPayment.sql;
+SOURCE database/procedures/order/CreateTempOrderSP.sql;
+SOURCE database/procedures/order/ExpiredOldOrderEVENT.sql;
+SOURCE database/procedures/order/ExpiredOldOrdersSP.sql;
+SOURCE database/procedures/order/ReleaseOrderResourcesSP.sql;
+SOURCE database/procedures/order/SuspendOrderAdminSP.sql;
+SOURCE database/procedures/order/SuspendOrderClientSP.sql;
+SELECT 'Todos los procedures creados exitosamente' AS Status;
